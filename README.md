@@ -7,7 +7,7 @@
 ****👨🏻‍💻 About Me****<br><br>I'm Fardous Nayeem from Dhaka, Bangladesh. I'm a Full-Stack Developer and Cyber Security Enthusiast. I earned my Bachelor of Science in Computer Science at BRAC University. <br><br>- 
 **Languages:** Python, Java, JavaScript, Dart, PHP.<br>- 
 **Frameworks & Tools:** Flask, Django, Flutter, Springboot, ReactJS, Boostrap, NodeJS, Docker, Postman, Firebase, MongoDB, Langchain.<br>- 
-**Expertise:** Web Development, Android App Development, Cyber Security & Machine Learning.<br><br>
+**Interests:** Web Development, Android App Development, Cyber Security & Machine Learning.<br><br>
 Feel free to reach out to me if you have any queries or about any potential collaborations or opportunities.
 
 <p align="left">
