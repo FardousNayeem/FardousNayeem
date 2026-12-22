@@ -30,10 +30,10 @@ Feel free to reach out to me if you have any queries or about any potential coll
 <table align="center">
   <tr>
     <td>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FardousNayeem&theme=nightowl&hide_border=false&include_all_commits=true&count_private=true&layout=compact&&langs_count=10" />
+      <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=FardousNayeem&theme=nightowl&card_width=500&card_height=215" alt="GitHub Streak" /></a>
     </td>
     <td>
-      <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=FardousNayeem&theme=nightowl&card_width=500&card_height=215" alt="GitHub Streak" /></a>
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FardousNayeem&theme=nightowl&hide_border=false&include_all_commits=true&count_private=true&layout=compact&&langs_count=10" />
     </td>
   </tr>
 </table>
